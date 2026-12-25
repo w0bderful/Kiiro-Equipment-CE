@@ -4,4 +4,4 @@ Combat Extended patch for [Kiiro Equipment Expansion](https://steamcommunity.com
 
 Requires [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044). Load after the original mod. Replaces Kiiro Equipment Recovery Fix and Aruminon's Kiiro Equipment Expansion CE Patch.
 
-Credits: NoFlag (original mod and restored definitions), Kiiro CE Patch (balance reference), Combat Extended team.
+Credits: NoFlag (original mod, restored definitions and preview image), Kiiro CE Patch (balance reference), Combat Extended team (badge).
