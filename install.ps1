@@ -8,7 +8,7 @@ $target=[IO.Path]::GetFullPath((Join-Path $mods 'Kiiro-Equipment-CE'))
 if([IO.Path]::GetDirectoryName($target) -ne $mods){throw 'Invalid installation path'}
 if(Test-Path -LiteralPath $target){Move-Item -LiteralPath $target -Destination "$backup/Kiiro-Equipment-CE"}
 New-Item -ItemType Directory -Path $target | Out-Null
-foreach($part in @('About','Defs','Patches','README.md')){Copy-Item -LiteralPath "$PSScriptRoot/$part" -Destination $target -Recurse -Force}
+foreach($part in @('1.7','About','Defs','Patches','Textures','README.md')){Copy-Item -LiteralPath "$PSScriptRoot/$part" -Destination $target -Recurse -Force}
 $config=Join-Path $ConfigDir 'ModsConfig.xml'
 [xml]$doc=Get-Content -LiteralPath $config -Raw
 $list=$doc.SelectSingleNode('/ModsConfigData/activeMods')

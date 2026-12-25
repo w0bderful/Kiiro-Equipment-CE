@@ -4,14 +4,14 @@
 
   <ThingCategoryDef>
     <defName>AmmoKiiroUL10mmRailgun</defName>
-    <label>Kiiro 10mm Railgun</label>
+    <label>Kiiro UL Sniper</label>
     <parent>AmmoAdvanced</parent>
     <iconPath>UI/Icons/ThingCategories/CaliberRailgunRifle</iconPath>
   </ThingCategoryDef>
 
   <CombatExtended.AmmoSetDef>
     <defName>AmmoSet_KiiroUL10mmRailgun</defName>
-    <label>Kiiro 10mm Railgun</label>
+    <label>Kiiro UL Sniper</label>
     <ammoTypes>
       <Ammo_KiiroUL10mmRailgun_Sabot>Bullet_KiiroUL10mmRailgun_Sabot</Ammo_KiiroUL10mmRailgun_Sabot>
     </ammoTypes>
@@ -19,8 +19,8 @@
 
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerAmmoBase">
     <defName>Ammo_KiiroUL10mmRailgun_Sabot</defName>
-    <label>Kiiro 10mm Railgun (Sabot)</label>
-    <description>Fin-stabilized tungsten carbide penetrator with discarding sabot, made for the kiiro ultra sniper rifle.</description>
+    <label>Kiiro UL Sniper (Railgun Sabot)</label>
+    <description>Railgun ammunition developed by the kiiro for their ultra sniper rifle, a lightweight railgun. It trades some of the power of heavy railguns for a weapon one person can carry.</description>
     <statBases>
       <Mass>0.03</Mass>
       <Bulk>0.03</Bulk>
@@ -34,21 +34,29 @@
       <li>AmmoKiiroUL10mmRailgun</li>
     </thingCategories>
     <graphicData>
-      <texPath>Things/Ammo/Railgun/Rifle</texPath>
-      <graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
+      <texPath>Things/Ammo/KiiroUL/Sabot</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <ammoClass>RailgunSabot</ammoClass>
   </ThingDef>
 
+  <!-- "As the holder's shooting level increases, the more likely it is to hit vital areas":
+       10% at shooting 5, 100% at 15, as in the original mod -->
+  <DamageDef ParentName="Bullet">
+    <defName>KiiroUL_SniperBullet</defName>
+    <label>bullet</label>
+    <workerClass>KiiroEquipmentCE.DamageWorker_UltraSniper</workerClass>
+  </DamageDef>
+
   <ThingDef ParentName="BaseBulletCE">
     <defName>Bullet_KiiroUL10mmRailgun_Sabot</defName>
-    <label>Kiiro 10mm Railgun bullet (Sabot)</label>
+    <label>Kiiro UL Sniper bullet (Railgun Sabot)</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <projectile Class="CombatExtended.ProjectilePropertiesCE">
-      <damageDef>Bullet</damageDef>
+      <damageDef>KiiroUL_SniperBullet</damageDef>
       <damageAmountBase>40</damageAmountBase>
       <armorPenetrationSharp>80</armorPenetrationSharp>
       <armorPenetrationBlunt>1200</armorPenetrationBlunt>
@@ -58,9 +66,9 @@
 
   <RecipeDef ParentName="AmmoRecipeBase">
     <defName>MakeAmmo_KiiroUL10mmRailgun_Sabot</defName>
-    <label>make Kiiro 10mm Railgun cartridge (Sabot) x200</label>
-    <description>Craft 200 Kiiro 10mm Railgun (Sabot) cartridges.</description>
-    <jobString>Making Kiiro 10mm Railgun (Sabot) cartridges.</jobString>
+    <label>make Kiiro UL Sniper (Railgun Sabot) cartridge x200</label>
+    <description>Craft 200 Kiiro UL Sniper (Railgun Sabot) cartridges.</description>
+    <jobString>Making Kiiro UL Sniper (Railgun Sabot) cartridges.</jobString>
     <workAmount>1600</workAmount>
     <ingredients>
       <li>
