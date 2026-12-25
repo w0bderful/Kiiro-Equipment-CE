@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Kiiro Equipment Expansion CE</name>
+  <author>w0bderful</author>
+  <packageId>w0bderful.kiiroequipmentce</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>CETeam.CombatExtended</packageId>
+      <displayName>Combat Extended</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2890901044</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>NoFlag.Kiiroexpansion</packageId>
+      <displayName>Kiiro Equipment Expansion</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3741356350</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>CETeam.CombatExtended</li>
+    <li>Ancot.KiiroRace</li>
+    <li>anyucute.kiirocepatch</li>
+    <li>NoFlag.Kiiroexpansion</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>Aruminon.KiiroEquipmentExpansion.CEPatch</li>
+    <li>w0bderful.kiiroequipmentrecovery</li>
+  </incompatibleWith>
+  <description>Combat Extended patch for Kiiro Equipment Expansion. Also restores its missing body armors.</description>
+</ModMetaData>
