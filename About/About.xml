@@ -3,7 +3,7 @@
   <name>Kiiro Equipment Expansion CE</name>
   <author>w0bderful</author>
   <packageId>w0bderful.kiiroequipmentce</packageId>
-  <modVersion>1.0.1</modVersion>
+  <modVersion>1.0.2</modVersion>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -29,5 +29,5 @@
     <li>Aruminon.KiiroEquipmentExpansion.CEPatch</li>
     <li>w0bderful.kiiroequipmentrecovery</li>
   </incompatibleWith>
-  <description>Combat Extended patch for Kiiro Equipment Expansion. Also restores its missing body armors.</description>
+  <description>Combat Extended patch for Kiiro Equipment Expansion.</description>
 </ModMetaData>
